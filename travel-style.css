@@ -1,0 +1,25 @@
+.header-text {
+    border: 25px;
+    text-align: center;
+    background-color: rgb(175, 242, 220);
+}
+.navbars nav img{
+    width: 100px;
+}
+.christo {
+    width: 100%;
+    border-radius: 12px;
+    border: 20px rgb(165, 221, 221);
+}
+.wrapper{
+    border-radius: 12px;
+    padding: 20px;
+    margin: 50px;
+    border: 2px;
+    box-shadow: 2px 3px 10px;
+}
+.card{
+    padding: 15px;
+    border-radius:20px ;
+    border: 2px;
+}

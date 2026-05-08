@@ -1,0 +1,9 @@
+#header-text{
+    background-color: rgba(147, 6, 247, 1);
+    border: 2px dotted rgb(2, 146, 243);
+}
+.home-heading{
+    width: 100%;
+    text-align: center;
+    border: 90px;
+}
